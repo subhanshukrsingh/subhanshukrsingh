@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Subhanshu Kumar Singh 👋
 
-<!--
-**subhanshukrsingh/subhanshukrsingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **B.Tech Information Technology Student** at Chandigarh Engineering College, CGC Landran  
+📍 India
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning **Python, HTML, and CSS**
+- 💡 Interested in **Web Development, Artificial Intelligence, and Software Development**
+- 🛠️ Building **AYSHU AI**, a personal assistant project
+- 🤝 Open to learning, collaborating, and beginner-friendly internship opportunities
+
+## Skills I'm Learning
+
+- Python
+- HTML
+- CSS
+
+## Projects
+
+### AYSHU AI
+A personal assistant project currently under development.
+
+## Goals
+
+- Strengthen my programming fundamentals
+- Build practical projects and share my progress
+- Gain real-world development experience
+
+---
+
+Thanks for visiting my profile! 😊
